@@ -2,7 +2,7 @@
 
 # WANDS · Product Search Ranking
 
-**Business goal.** Help shoppers find the right products faster by moving relevant items higher in search results. This project measures how much a learned reranker improves the top results over a lexical BM25 baseline.
+Help shoppers find the right products faster by moving relevant items higher in search results. This project measures how much a learned reranker improves the top results over a lexical BM25 baseline.
 
 ## Results
 
